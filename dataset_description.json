@@ -1,0 +1,35 @@
+{
+  "Name": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 1",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jasmin Patel",
+    "Madeline Jarvis",
+    "Harrison Nagel"
+  ],
+  "HowToAcknowledge": "Please cite Patel, Jarvis, & Nagel (2026, Harvard Dataverse, https://doi.org/10.7910/DVN/2X2JSY) and Patel, Turner, Nagel, Jarvis, Robinson, & Hogendoorn (2026, The Journal of Neuroscience, https://doi.org/10.1523/jneurosci.1325-26.2026).",
+  "EthicsApprovals": [
+    "All data collection was conducted at Queensland University of Technology (ethical approval no.: 6989). All participants had normal or corrected-to-normal vision and provided informed consent."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/2X2JSY",
+      "URL": "https://doi.org/10.7910/DVN/2X2JSY",
+      "Version": "1.0"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1523/jneurosci.1325-26.2026",
+    "https://osf.io/preprints/psyarxiv/v84z5_v1",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/2X2JSY",
+    "https://github.com/JasminPatelSci/Occlusion"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework BioSemi BDF BIDS curator",
+      "Description": "Unpacked Harvard Dataverse 10.7910/DVN/2X2JSY v1.0 BioSemi ActiveTwo BDF recordings, anonymised BDF ASCII patient/recording/date header fields, extracted 24-bit Status trigger events, and generated BioSemi hardware sidecars and NeuralReport QC."
+    }
+  ]
+}

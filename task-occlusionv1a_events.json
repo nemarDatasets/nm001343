@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the digital trigger transition from the start of recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the trigger transition impulse in seconds (0 for instantaneous digital edge).",
+    "Units": "s"
+  },
+  "value": {
+    "LongName": "BioSemi Status low-byte trigger code",
+    "Description": "8-bit integer trigger code recorded on bits 1-8 of the BioSemi Status channel (per https://github.com/JasminPatelSci/Occlusion): localiser stimulus position codes 1..40 paired with 41..44 (duration + target/response markers in 1a_Run_Occlusion_Task.m); rotating motion/occlusion wedge position codes 51..90 (non-target) and 91..130 (target) paired with bitmask condition codes 131+ encoding firstInTrial (+1), lastInTrial (+2), startOcclusion (+4), clockwise direction (+8), and onsetOccluder (+16); 252 = participant spacebar target response; 254 = experiment start; 255 = experiment end."
+  },
+  "sample": {
+    "LongName": "Sample index",
+    "Description": "Zero-based sample index of the trigger transition in the 1024.0 Hz BDF recording."
+  }
+}

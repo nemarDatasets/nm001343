@@ -1,0 +1,22 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier matching upstream Harvard Dataverse archive names (sub-01 through sub-23)."
+  },
+  "experiment_subtype": {
+    "Description": "Experiment 1 protocol subtype in Patel et al. (2026) inferred from upstream BIDS task label.",
+    "Levels": {
+      "Experiment_1A": "Experiment 1A (task-occlusionv1a: sub-01 through sub-13; variable short/long localiser timing plus auxiliary position report).",
+      "Experiment_1B": "Experiment 1B (task-occlusionv1b: sub-14 through sub-23; uniform 100 ms on / 100 ms off localiser flashes with purple colour-change target detection)."
+    }
+  },
+  "sessions_completed": {
+    "Description": "Number of experimental EEG sessions completed and present in the deposit (2 sessions for 22 participants; 1 session for sub-09)."
+  },
+  "analysis_status": {
+    "Description": "Inclusion status in Experiment 1 analyses reported in the Harvard Dataverse release note and Patel et al. (2026).",
+    "Levels": {
+      "included": "Completed both experimental sessions and included in the N = 22 Experiment 1 manuscript sample.",
+      "excluded_incomplete_single_session": "Completed session 1 (ses-01) only and was not included in manuscript analyses (sub-09, per Harvard Dataverse missing-data note)."
+    }
+  }
+}

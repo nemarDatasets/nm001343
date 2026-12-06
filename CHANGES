@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial curated BIDS-EEG release of Harvard Dataverse 10.7910/DVN/2X2JSY (Version 1.0, CC-BY-4.0, Experiment 1 of Patel et al., 2026): 23 participants / 45 1024 Hz BioSemi ActiveTwo BDF sessions (60.604444 h) with anonymised BDF ASCII headers, 45/45 Status trigger events.tsv tables, BioSemi hardware sidecars, and derivatives/neuralreport quality-control outputs.
