@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jasmin Patel": {
+      "orcid": "0009-0008-3779-5472",
+      "affiliations": [
+        {
+          "name": "Queensland University of Technology"
+        }
+      ]
+    },
+    "Madeline Jarvis": {},
+    "Harrison Nagel": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/2X2JSY",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1523/jneurosci.1325-26.2026",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001343",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001343",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 1",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "45.57 GB (47 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "EEG recordings from Experiment 1 of a study on how the human brain encodes the offset of objects that become occluded. Data were recorded from 23 participants using a 64-channel BioSemi ActiveTwo system while they viewed rotating wedge stimuli that passed behind occluders. The dataset covers two protocol variants (1A and 1B) and supports multivariate pattern analysis of neural offset representations.",
+  "methods_description": "EEG was recorded at 1024 Hz with a 64-channel BioSemi ActiveTwo system, plus 8 EXG external channels (including EOG and mastoid electrodes) and a digital Status trigger channel. Stimuli were shown on a 120 Hz 1920x1080 monitor at a 60 cm viewing distance. Experiment 1A used variable short/long localiser timing with position-report prompts. Experiment 1B used uniform 100 ms on/off localiser flashes with purple target colour-change detection. Most participants completed two sessions.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "occlusion"
+    },
+    {
+      "term": "object perception"
+    },
+    {
+      "term": "offset encoding"
+    },
+    {
+      "term": "multivariate pattern analysis"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    }
+  ],
+  "source_hash": "484af74488cc5986a892b71c0cffb624db128016a725f7df2bd0650eaa1dd068"
+}
