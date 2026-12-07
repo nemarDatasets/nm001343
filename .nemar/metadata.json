@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 1",
+  "description": "BIDS-formatted EEG recordings from Experiment 1 of a study on how the human brain encodes the offset of occluded objects. Data were collected from 23 participants using a 64-channel BioSemi ActiveTwo system while they viewed rotating wedge stimuli in a localiser and occlusion paradigm. Two protocol variants (1A and 1B) are included, with trigger events extracted from the Status channel.",
+  "methods_description": "EEG was recorded at 1024 Hz with a 64-channel BioSemi ActiveTwo system, plus 8 external EXG channels (EOG and mastoids) and a digital Status trigger channel. Stimuli were presented on a 120 Hz 1920x1080 monitor at 60 cm viewing distance. Participants completed two sessions, with localiser and rotating-wedge occlusion tasks. Experiment 1A used variable localiser timing with position-report prompts. Experiment 1B used uniform 100 ms flashes with purple target colour-change detection.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jasmin Patel": {
       "orcid": "0009-0008-3779-5472",
@@ -13,6 +18,28 @@
     "Madeline Jarvis": {},
     "Harrison Nagel": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "visual occlusion"
+    },
+    {
+      "term": "object perception"
+    },
+    {
+      "term": "offset encoding"
+    },
+    {
+      "term": "multivariate pattern analysis"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/2X2JSY",
@@ -35,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "More than meets the eye? Differential neural offset encoding of occluded objects. Experiment 1",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "45.57 GB (47 files)"
   ],
@@ -51,31 +75,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "EEG recordings from Experiment 1 of a study on how the human brain encodes the offset of objects that become occluded. Data were recorded from 23 participants using a 64-channel BioSemi ActiveTwo system while they viewed rotating wedge stimuli that passed behind occluders. The dataset covers two protocol variants (1A and 1B) and supports multivariate pattern analysis of neural offset representations.",
-  "methods_description": "EEG was recorded at 1024 Hz with a 64-channel BioSemi ActiveTwo system, plus 8 EXG external channels (including EOG and mastoid electrodes) and a digital Status trigger channel. Stimuli were shown on a 120 Hz 1920x1080 monitor at a 60 cm viewing distance. Experiment 1A used variable short/long localiser timing with position-report prompts. Experiment 1B used uniform 100 ms on/off localiser flashes with purple target colour-change detection. Most participants completed two sessions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "occlusion"
-    },
-    {
-      "term": "object perception"
-    },
-    {
-      "term": "offset encoding"
-    },
-    {
-      "term": "multivariate pattern analysis"
-    },
-    {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
-    }
-  ],
-  "source_hash": "484af74488cc5986a892b71c0cffb624db128016a725f7df2bd0650eaa1dd068"
+  "source_hash": "baea5b6692865bb9270390baa487b02f170e50d322201379ef1dd99926bb11f1"
 }
