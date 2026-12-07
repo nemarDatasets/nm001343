@@ -31,5 +31,6 @@
       "Name": "nemar-digestion-framework BioSemi BDF BIDS curator",
       "Description": "Unpacked Harvard Dataverse 10.7910/DVN/2X2JSY v1.0 BioSemi ActiveTwo BDF recordings, anonymised BDF ASCII patient/recording/date header fields, extracted 24-bit Status trigger events, and generated BioSemi hardware sidecars and NeuralReport QC."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001343"
 }
